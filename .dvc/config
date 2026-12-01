@@ -1,0 +1,4 @@
+[core]
+    remote = origin
+['remote "origin"']
+    url = https://dagshub.com/Y-K-SAI-SRIKAR/Thermal_Animal_Detector.dvc
