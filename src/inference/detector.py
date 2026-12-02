@@ -6,7 +6,7 @@ from ultralytics import YOLO
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
 
-MODEL_PATH = ROOT_DIR / "outputs" / "training" / "yolov8m_full" / "weights" / "best.pt"
+MODEL_PATH = ROOT_DIR / "models" / "thermal_animal_yolov8m.pt"
 
 OUTPUT_DIR = ROOT_DIR / "outputs" / "predictions"
 
