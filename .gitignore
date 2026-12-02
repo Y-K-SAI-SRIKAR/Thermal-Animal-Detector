@@ -1,2 +1,4 @@
 .git-sha1-backup/
 .env
+.vscode
+dataset/processed/yolo_v1/
